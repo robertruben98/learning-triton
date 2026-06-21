@@ -1,0 +1,14 @@
+# Triton ships *inside* the PyTorch wheel — you do not pip install it separately.
+#
+# This project was run on an NVIDIA RTX 5070 Ti (Blackwell, sm_120), which needs
+# a CUDA 12.8 build of PyTorch. Install the matching wheel first, e.g.:
+#
+#   pip install --pre torch --index-url https://download.pytorch.org/whl/nightly/cu128
+#
+# On older GPUs a stable CUDA build works just as well:
+#
+#   pip install torch
+#
+# After torch is installed, the deps below are all that's extra.
+numpy
+matplotlib
